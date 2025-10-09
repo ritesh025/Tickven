@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
@@ -34,3 +35,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+=======
+# Tickven
+TickVen is a cutting-edge stock market platform designed to empower traders and investors with real-time insights, intelligent alerts, and comprehensive analytics. Whether you're tracking individual stocks, monitoring market trends, or diving deep into data, TickVen offers the tools and resources you need to stay ahead of the curve.
+>>>>>>> 7e5ba26ece217aca876f0ab1b7f07207d65c179e
